@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body{
+    background-color: grey;
+    color:white;
+}
+
+textarea::placeholder{
+    font-size: 20px;
+}
